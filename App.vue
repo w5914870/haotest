@@ -34,12 +34,12 @@ button {
   font-size: 14px;
   border: none;
   border-radius: 6px;
-  background: #42b883;
+  background: #e53935;
   color: #fff;
   cursor: pointer;
 }
 
 button:hover {
-  background: #369f6e;
+  background: #c62828;
 }
 </style>
